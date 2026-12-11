@@ -1,2 +1,3 @@
-# Jenkins
-Proyecto de CI/CD con Jenkins
+# Jenkins con Docker
+
+Proyecto de CI/CD usando Jenkins en contenedores.
