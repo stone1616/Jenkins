@@ -1,14 +1,20 @@
 #! /bin/bash
 
+echo "creando el entorno virtual"
+
+python3 -m venv venv
+
 echo "activando el entorno virtual"
-source venv/bin/active
+
+source venv/bin/activate
 
 echo "instalando dependencias"
 
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 
 echo "ejecutando pruebas con pytest"
 
-pytest test/ --junitxml=reports/test-results.xml --html=reports/test-results.html  -self-contained-html
+mkdir -p reports
+pytest test/ --junitxml=reports/test-results.xml --html=reports/test-results.html  --self-contained-html
 
 echo "pruebas finalizadas resultados en reports"
