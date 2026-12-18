@@ -12,7 +12,7 @@ public class AppTest
    @Test
    public void testSumar(){
        App app = new App();
-       assertEquals(10, app.sumar(2,3));
+       assertEquals(5, app.sumar(2,3));
    }
 
 
