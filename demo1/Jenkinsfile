@@ -10,7 +10,11 @@ pipeline{
     stages{
         stage('build'){
             steps{
-                sh 'mvn clean install'
+                dir('demo1') {
+ 
+                   sh 'mvn clean install'
+     
+                }
             }
         
         }
