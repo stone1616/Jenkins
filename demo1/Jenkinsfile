@@ -21,13 +21,17 @@ pipeline{
         }
         stage('Test'){
             steps{
-                sh 'mvn test'
+                dir('demo1') {
+                   sh 'mvn test'
+                }
             }
         }
 
         stage('Deploy'){
             steps{
-                echo "simulando un desplieque a un servidor de aplicaciones"
+                dir('demo1') {
+                   echo "simulando un desplieque a un servidor de aplicaciones"
+                }
             }
         }
 
